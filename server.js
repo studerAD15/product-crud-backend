@@ -24,7 +24,7 @@ mongoose
   .then(() => console.log("MongoDB Connected"))
   .catch((err) => console.error("Mongo connection error", err));
 
-const productRoutes = require("./routes/productRoutes");
+const productRoutes = require("./routes/productroutes");
 app.use("/api/products", productRoutes);
 
 // generic error handler
